@@ -1,2 +1,2 @@
 # Py100Practice
-从无到有学习Python语言
+From 0 to 1
